@@ -1,3 +1,7 @@
+# 0.1.7
+
+- No archive folder (NUU Flint Task 1362). `folders:` has no `Mesh/Archive/` entry. The README names only the folder `Mesh/Memories/`. A memory moves to `log` with its `state` field and stays in its folder.
+
 # 0.1.5
 
 - One workflow for each mode (NUU Orbh Task 748). `wkfl-mem-consolidate` has `> [!headless]` callouts in its stages, and `init-mem` has a `# Headless` section. `hwkfl-mem-consolidate` and `hinit-mem` are deleted. A headless session loads the shard with `flint shard start mem`.

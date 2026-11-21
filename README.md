@@ -26,7 +26,7 @@ The design **borrows the cognitive structure** of mature memory systems (tiered 
 
 ## Installs
 
-- `Mesh/Memories/` and `Mesh/Archive/Memories/` (folders)
+- `Mesh/Memories/` (folder)
 - `Mesh/Memories/(Memory) INDEX.md` (seed index, `inst-mem-index.md`)
 - `Mesh/(Dashboard) Memories.md` (DataviewJS: active vs log, `inst-mem-memories_dashboard.md`)
 - `(Type) Memory (Memory Shard).md` (type definition)
