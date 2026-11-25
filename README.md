@@ -28,7 +28,6 @@ The design **borrows the cognitive structure** of mature memory systems (tiered 
 
 - `Mesh/Memories/` (folder)
 - `Mesh/Memories/(Memory) INDEX.md` (seed index, `inst-mem-index.md`)
-- `Mesh/(Dashboard) Memories.md` (DataviewJS: active vs log, `inst-mem-memories_dashboard.md`)
 - `(Type) Memory (Memory Shard).md` (type definition)
 - Note template `otmp-mem-memory.md` (Templater)
 
@@ -42,6 +41,5 @@ Shards/(Dev Local) Memory/
   workflows/     dev-wkfl-mem-consolidate.md (one workflow for each mode)
   templates/     dev-tmp-mem-memory-v0.1.md
   knowledge/     dev-knw-mem-{model,lifecycle}.md
-  install/       type-mem-memory.md, inst-mem-index.md,
-                 inst-mem-memories_dashboard.md, otmp-mem-memory.md   (NOT prefixed)
+  install/       type-mem-memory.md, inst-mem-index.md, otmp-mem-memory.md   (NOT prefixed)
 ```

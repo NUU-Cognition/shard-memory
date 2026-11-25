@@ -53,7 +53,6 @@ Consequences of the stance:
 Mesh/Memories/
   (Memory) INDEX.md          ← Tier 1: always-loaded hub; lists ACTIVE memories only
   (Memory) NNN <Topic>.md    ← Tier 2: atomic notes (active or log, distinguished by `state`)
-Mesh/(Dashboard) Memories.md ← DataviewJS view: active vs log
 ```
 
 One folder, one type, one lifecycle field (`state: active | log`). That is the entire structural surface — see [[dev-knw-mem-lifecycle]] for how it moves.

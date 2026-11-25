@@ -54,12 +54,6 @@ The one transition is **active → log** — the "forget" operation: *move, don'
 
 Periodic curation is the [[dev-wkfl-mem-consolidate]] workflow (log stale memories, merge duplicates, sharpen the index) — deliberate, human-reviewed, never automatic.
 
-## Dashboards
-
-| Dashboard | Purpose | Maintained By |
-|-----------|---------|---------------|
-| `(Dashboard) Memories.md` | Active vs log memories at a glance | DataviewJS |
-
 ## Rules
 
 - Memory lives only in `Mesh/Memories/` — one flat folder; `state` (not location) distinguishes active from log.

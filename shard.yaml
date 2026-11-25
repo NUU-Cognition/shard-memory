@@ -21,9 +21,6 @@ install:
   - source: inst-mem-index.md
     dest: Mesh/Memories/(Memory) INDEX.md
     mode: once
-  - source: inst-mem-memories_dashboard.md
-    dest: Mesh/(Dashboard) Memories.md
-    mode: once
   - source: otmp-mem-memory.md
     dest: "Shards/(Shards) Obsidian Templates/otmp-mem-memory.md"
     mode: force

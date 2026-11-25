@@ -1,6 +1,7 @@
 # 0.1.7
 
 - No archive folder (NUU Flint Task 1362). `folders:` has no `Mesh/Archive/` entry. The README names only the folder `Mesh/Memories/`. A memory moves to `log` with its `state` field and stays in its folder.
+- The shard installs no dashboard (NUU Flint Task 1375). `install:` has no entry for `Mesh/(Dashboard) Memories.md`, and the payload `install/inst-mem-memories_dashboard.md` is deleted. An install of this version deletes an installed `(Dashboard) Memories.md` that has no change. A changed copy stays, and the lock record stops listing it. No init, skill, workflow, template, or knowledge file names the dashboard now.
 
 # 0.1.5
 
